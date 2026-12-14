@@ -2,8 +2,39 @@
 
 ### DEPARTMENT OF INSTRUMENTATION ENGINEERING
 
+**Applied Physics | Research and Numerical Simulation**
+
 ---
 
-**Applied Physics Research Papers and Numerical Simulation**
+## Project Team
 
-This repository contains research papers, theoretical analysis, and numerical simulations developed as part of the Applied Physics course.
+**Group Members:**
+
+1. Naura Ratu Kanza Almahira - 2042261024
+2. Marsyauli Getsemani Siregar - 2042261059
+3. Shalsabila Aisyah Agustini - 2042261070
+
+---
+
+## About This Project
+
+This repository contains research papers and numerical simulations developed as part of the Applied Physics course.
+
+## Research Papers
+
+### Research Paper I
+[Read Full Paper (PDF)](Paper-1_Rotational-Dynamics.pdf)
+
+### Research Paper II
+[Read Full Paper (PDF)](Paper-2_Fluid-Mechanics.pdf)
+
+## Software and Tools
+
+- MATLAB
+- Python
+- GNUplot
+- LaTeX (Overleaf)
+
+---
+
+**Department of Instrumentation Engineering**
