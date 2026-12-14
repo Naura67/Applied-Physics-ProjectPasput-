@@ -23,10 +23,10 @@ This repository contains research papers and numerical simulations developed as 
 ## Research Papers
 
 ### Research Paper I
-[Read Full Paper (PDF)](Paper-1_Rotational-Dynamics.pdf)
+[Paper 1 - Rotational Dynamics (PDF)](Paper-1_Rotational-Dynamics.pdf)
 
 ### Research Paper II
-[Read Full Paper (PDF)](Paper-2_Fluid-Mechanics.pdf)
+[Paper 2 - Judul Penelitian Kedua (PDF)](Paper-2_Fluid-Mechanics.pdf)
 
 ## Software and Tools
 
